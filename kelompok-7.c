@@ -1,6 +1,3 @@
 #include <stdio.h>
-
-int main();
-printf ("Assalamualaikum");
-
-return 0;
+#include <stdlib.h>
+#include <time.h>
