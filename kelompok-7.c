@@ -31,3 +31,19 @@ void selectionSort(int arr[], int n) {
 void isiData(int arr[], int n) {
     srand(time(NULL)); // Mengatur bibit acak berdasarkan waktu saat ini agar angka selalu berubah
     for (int i = 0; i < n; i++) {
+arr[i] = (rand() % 100) + 1; // Menghasilkan angka acak dari 1 sampai 100
+    }
+}
+
+int main() {
+    int ukuran[] = {100, 200, 300};
+    int data[300];
+    int loop = 100;
+
+    printf("\nN Data\t| Bubble (ms)\t| Selection (ms)\t| Memori Terpakai\n");
+    printf("-----------------------------------------------------------------\n");
+
+    for (int s = 0; s < 3; s++) {
+        int n = ukuran[s]; //perulangan giliran
+
+        isiData (data, n);
