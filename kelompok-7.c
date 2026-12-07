@@ -14,3 +14,20 @@ void bubbleSort(int arr[], int n) {
     }
 }
 
+void selectionSort(int arr[], int n) {
+    for (int i = 0; i < n - 1; i++) {
+         int terendah = i;
+        for (int j = i + 1; j < n; j++) {
+            if (arr[j] < arr[terendah]) {
+                terendah = j;
+            }
+        }
+        int temp = arr[i];
+        arr[i] = arr[terendah];
+        arr[terendah] = temp;
+    }
+}
+
+void isiData(int arr[], int n) {
+    srand(time(NULL)); // Mengatur bibit acak berdasarkan waktu saat ini agar angka selalu berubah
+    for (int i = 0; i < n; i++) {
