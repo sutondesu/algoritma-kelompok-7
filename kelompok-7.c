@@ -47,3 +47,25 @@ int main() {
         int n = ukuran[s]; //perulangan giliran
 
         isiData (data, n);
+
+        clock_t mulai, selesai;
+
+        mulai = clock();
+        for (int i = 0; i < loop; i++) {
+     
+        bubbleSort(data, n);
+        }
+        selesai = clock();
+        double waktuBubble = ((double)(selesai - mulai) / CLOCKS_PER_SEC) * 1000;
+
+        mulai = clock();
+        for (int i = 0; i < loop; i++) {
+            selectionSort(data, n);
+        }
+        selesai = clock();
+        double waktuSelection = ((double)(selesai - mulai) / CLOCKS_PER_SEC) * 1000;
+
+        printf("%d\t| %.4f\t| %.4f\t\t| %lu Bytes\n",n , waktuBubble, waktuSelection, n * sizeof(int));
+    }
+    return 0;
+}
